@@ -1,5 +1,4 @@
 # SEO Software to optimize your business website with minimum efforts by London's Top Seo, development & Marketing experts.
-
 **Introduction:** 
 
 We  is a **london based development company**, with some of the top developer. currently in process of developing a innovative SEO software which would study the competitors and best ranking pages for a keyword and would not only suggest the relevant changes on website but will also implement those changes across the platform. There are lots of plugins available but our's will be fully automatic, functional and secure. We would also like to thank [Seo Expert London Ltd](https://seoexpert.london) for the technical co-operation and time to time funding for the project. 
